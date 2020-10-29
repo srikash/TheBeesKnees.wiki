@@ -17,6 +17,7 @@
 10. add to PATH by running `echo 'export ANTSPATH=/opt/ANTs/bin' >> ~/.bashrc` and `echo 'export PATH=${ANTSPATH}:$PATH' >> ~/.bashrc`
 
 ## Check install
-Open a new terminal and run `antsRegistration -h`
+Open a new terminal and run `antsRegistration -h`  
 
+<img src="https://github.com/srikash/TheBeesKnees/raw/main/imgs/thats-how-you-get-ants.jpg" width="500">
 
