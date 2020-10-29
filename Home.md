@@ -1,5 +1,7 @@
-Welcome to the wiki! This is a place for elaborate musings of stuff in/not in this repo.
+# Welcome to the wiki! 
+A place for elaborate musings of stuff in/not in this repo.
 
-Pages:
-1. [[Upgrade CMake version on Ubuntu|https://github.com/srikash/TheBeesKnees/wiki/Upgrade-CMake-version-on-Ubuntu]]
-2. [[Installing Docker on Ubuntu|https://github.com/srikash/TheBeesKnees/wiki/Installing-Docker-on-Ubuntu]]
+### Pages:
+1. [[How-To upgrade CMake|https://github.com/srikash/TheBeesKnees/wiki/Upgrade-CMake-version-on-Ubuntu]]
+2. [[How-To install Docker|https://github.com/srikash/TheBeesKnees/wiki/Installing-Docker-on-Ubuntu]]
+3. [[How-To use SPM12 Docker|https://github.com/srikash/TheBeesKnees/wiki/Installing-SPM12-(dockerised)]]
