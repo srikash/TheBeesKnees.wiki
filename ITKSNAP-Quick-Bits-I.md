@@ -1,6 +1,4 @@
-# ITK-SNAP Segmentation I
-
-### Segmenting for laminar analysis
+### Segmenting tip for laminar analysis
 
 1. Open upsampled anatomical image in ITK-SNAP `itksnap -g mp2rage_t1w.nii`
 
