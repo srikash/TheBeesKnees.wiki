@@ -22,8 +22,8 @@ For my Intuos P&T, the Button Map is as follows:
 ### My config for ITKSNAP on Tablet
 
 Scroll  
-`xsetwacom set "Wacom Intuos PT S Pad pad" Button 3 key "PgDn"`   
-`xsetwacom set "Wacom Intuos PT S Pad pad" Button 1 key "PgUp"`
+`xsetwacom set "Wacom Intuos PT S Pad pad" Button 3 key "PgUp"`   
+`xsetwacom set "Wacom Intuos PT S Pad pad" Button 1 key "PgDn"`
 
 Complete ROI and fill  
 `xsetwacom set "Wacom Intuos PT S Pad pad" Button 9 key "return"`
