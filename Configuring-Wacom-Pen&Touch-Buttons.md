@@ -21,14 +21,14 @@ For my Intuos P&T, the Button Map is as follows:
 
 ### My config for ITKSNAP on Tablet
 
-Scroll
-`xsetwacom set "Wacom Intuos PT S Pad pad" Button 3 key "PgDn"` 
+Scroll  
+`xsetwacom set "Wacom Intuos PT S Pad pad" Button 3 key "PgDn"`   
 `xsetwacom set "Wacom Intuos PT S Pad pad" Button 1 key "PgUp"`
 
-Complete ROI and fill
+Complete ROI and fill  
 `xsetwacom set "Wacom Intuos PT S Pad pad" Button 9 key "return"`
 
-Undo everything
+Undo everything  
 `xsetwacom set "Wacom Intuos PT S Pad pad" Button 8 key "Esc"`
 
      PgDn             Return
@@ -43,10 +43,10 @@ Undo everything
 
 ### My config on Stylus
 
-Complete ROI and fill
+Complete ROI and fill  
 `xsetwacom set "Wacom Intuos PT S Pen stylus" Button 2 key "return"`
 
-Undo stepwise
+Undo stepwise  
 `xsetwacom set "Wacom Intuos PT S Pen stylus" Button 3 key "Backspace"`
 
 #### Extras
