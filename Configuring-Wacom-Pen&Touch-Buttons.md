@@ -23,14 +23,18 @@ For my Intuos P&T, the Button Map is as follows:
 
 `xsetwacom set "Wacom Intuos PT S Pad pad" Button 3 key "PgDn"` (scroll)
 
-`xsetwacom set "Wacom Intuos PT S Pad pad" Button 1 key "return"` (complete ROI and fill)
+`xsetwacom set "Wacom Intuos PT S Pad pad" Button 1 key "PgUp"` (scroll)
 
-`xsetwacom set "Wacom Intuos PT S Pad pad" Button 9 key "PgUp"` (scroll)
+`xsetwacom set "Wacom Intuos PT S Pad pad" Button 9 key "return"` (complete ROI and fill)
 
-`xsetwacom set "Wacom Intuos PT S Pad pad" Button 8 key "Esc"` (complete ROI and fill)
+`xsetwacom set "Wacom Intuos PT S Pad pad" Button 8 key "Esc"` (undo everything)
 
-     PgDn               PgUp
-     Return             Esc
+`xsetwacom set "Wacom Intuos PT S Pen stylus" Button 2 key "return"` (complete ROI and fill)
+
+`xsetwacom set "Wacom Intuos PT S Pen stylus" Button 3 key "Backspace"` (undo step)
+
+     PgDn             Return
+     PgUp                Esc
     *-----------------------*
     |                       |
     |                       |
@@ -38,3 +42,7 @@ For my Intuos P&T, the Button Map is as follows:
     |                       |
     |                       |
     *-----------------------*
+
+#### Extras
+If one accidentally messes up the clicking/drawing function, try this `xsetwacom set "Wacom Intuos PT S Pen stylus" Button 1 key "button 1"`
+
