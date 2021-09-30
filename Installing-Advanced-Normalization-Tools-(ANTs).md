@@ -10,7 +10,7 @@
 3. `mkdir ANTs/Build`
 4. `mkdir /opt/ANTs` (may require sudo)
 5. `cd ANTs/Build`
-6. `cmake -DCMAKE_INSTALL_PREFIX=/opt/ANTs ../ 2>&1 | tee cmake.log`
+6. `cmake -DBUILD_TESTING=OFF -DCMAKE_INSTALL_PREFIX=/opt/ANTs ../ 2>&1 | tee cmake.log`
 7. `make -j 4 2>&1 | tee build.log`
 8. `cd ANTS-build`
 9. `make install 2>&1 | tee install.log` (if it fails, try with sudo).
