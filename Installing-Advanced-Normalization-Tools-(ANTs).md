@@ -1,6 +1,6 @@
 ## Prerequisites
 1. **_git_** (`sudo apt install -y git`)
-2. **_build-essentials_** (`sudo apt install -y build-essentials`)
+2. **_build-essentials_** (`sudo apt install -y build-essential`)
 3. **_ccache_** (`sudo apt install -y ccache`)
 4. **_cmake_** ([How-To install/upgrade cmake](https://github.com/srikash/TheBeesKnees/wiki/Upgrade-CMake-version-on-Ubuntu))
 
