@@ -6,3 +6,6 @@
 ### give devtool arguments in R
 `> devtools::install_github("ANTsX/ANTsRCore",args="COPY_SCRIPT_FILES_TO_BIN_DIR")`
 
+### compile faster
+`> Sys.setenv(MAKEFLAGS="-j12")`
+`> readRenviron(~/.Renviron)`
