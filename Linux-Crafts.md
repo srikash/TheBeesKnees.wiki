@@ -12,6 +12,8 @@ done`
 
 ## Remove from PATH
 `directory_to_remove=/home/sriranga/Gitlab_Projects/faceoff`
+
 `PATH=:$PATH:PATH=${PATH//:$directory_to_remove:/:}`
+
 `PATH=${PATH#:}; PATH=${PATH%:}`
 
