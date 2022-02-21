@@ -8,4 +8,8 @@
 
 ### compile faster
 `> Sys.setenv(MAKEFLAGS="-j12")`
+
 `> readRenviron(~/.Renviron)`
+
+### Set libpaths
+`> R_LIBS_SITE="/home/sriranga/R" R -q -e 'print(.libPaths())'`
