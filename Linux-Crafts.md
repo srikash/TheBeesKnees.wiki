@@ -11,7 +11,7 @@ tar -zcvf "${i%/}.tar.gz" "$i";
 done`
 
 ## Remove from PATH
-`directory_to_remove=/home/sriranga/Gitlab_Projects/faceoff`
+`directory_to_remove=/home/${USER}/Github_Projects/hello_world`
 
 `PATH=:$PATH:PATH=${PATH//:$directory_to_remove:/:}`
 
