@@ -14,3 +14,8 @@
 
 ### Set libpaths
 `> R_LIBS_SITE="/home/sriranga/R" R -q -e 'print(.libPaths())'`
+
+
+## AFNI stuff
+#### Make Plumb datasets Oblique again - to move between AFNI, FSL etc.
+`3drefit -atrcopy untouched_dataset.nii.gz IJK_TO_DICOM_REAL afnied_dataset.nii.gz`
