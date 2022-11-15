@@ -5,7 +5,7 @@
 4. dcm2niix ([rordenlab](https://github.com/rordenlab/dcm2niix/releases))
 
 ## Install using Pip
-1. Create a conda virtual environment `conda create --name bidscoin python=3.7`
+1. Create a conda virtual environment `conda create --name bidscoin python=3.8`
 
 2. Activate the virtual environment: `conda activate bidscoin`
 
