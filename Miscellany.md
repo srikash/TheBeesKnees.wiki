@@ -22,3 +22,7 @@
 
 #### Generate 3dAllineate-able identity matrix
 `echo '1dApar2mat 0 | tail -3' > identity.aff12.1D`
+
+#### When doing some reslicing of TFL maps - first rescale refvolt and then do this
+
+`3dWarp -overwrite -verb -prefix output.nii -card2oblique mp2rage.nii -gridset mp2rage.nii tfl.nii`
