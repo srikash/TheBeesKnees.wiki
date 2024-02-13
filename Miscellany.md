@@ -19,3 +19,6 @@
 ## AFNI stuff
 #### Make Plumb datasets Oblique again - to move between AFNI, FSL etc.
 `3drefit -atrcopy untouched_dataset.nii.gz IJK_TO_DICOM_REAL afnied_dataset.nii.gz`
+
+#### Generate 3dAllineate-able identity matrix
+`echo `1dApar2mat 0 | tail -3` > identity.aff12.1D`
