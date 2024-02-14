@@ -26,3 +26,6 @@
 #### When doing some reslicing of TFL maps - first rescale refvolt and then do this
 
 `3dWarp -overwrite -verb -prefix output.nii -card2oblique mp2rage.nii -gridset mp2rage.nii tfl.nii`
+
+#### fslmerge analogue
+`3dTcat -verb -prefix merged_part-mag_bold.nii.gz func_run-1_part-mag_bold.nii.gz func_run-2_part-mag_bold.nii.gz`
